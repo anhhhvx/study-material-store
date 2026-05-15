@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tài Liệu Skibidi - Danh mục</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="category" data-category="it">
+    <button id="backToTop" class="back-to-top" aria-label="Cuộn lên đầu trang">↑</button>
+    <div id="site-header"></div>
+
+    <div class="main-wrapper">
+        <main class="content">
+            <section class="section-heading">
+                <div>
+                    <p class="eyebrow">Danh mục sản phẩm</p>
+                    <h2 id="categoryTitle">Danh mục tài liệu</h2>
+                    <p id="categoryDescription" class="muted-text">Lọc theo phân loại hoặc tìm theo tên sản phẩm.</p>
+                </div>
+            </section>
+
+            <section class="filter-panel">
+                <form id="categoryFilterForm" class="filter-form">
+                    <div class="field-group">
+                        <label for="categorySelect">Phân loại</label>
+                        <select id="categorySelect" name="category"></select>
+                    </div>
+                    <div class="field-group">
+                        <label for="subcategorySelect">Nhóm con</label>
+                        <select id="subcategorySelect" name="subcategory">
+                            <option value="">Tất cả</option>
+                        </select>
+                    </div>
+                    <div class="field-group field-grow">
+                        <label for="searchInput">Tên sản phẩm</label>
+                        <input id="searchInput" name="search" type="text" placeholder="Nhập tên tài liệu cần tìm">
+                    </div>
+                    <button class="btn-primary filter-btn" type="submit">Lọc sản phẩm</button>
+                </form>
+            </section>
+
+            <section class="section-block">
+                <div class="section-heading">
+                    <h3 id="categoryCount">Danh sách sản phẩm</h3>
+                </div>
+                <div id="categoryProducts" class="doc-grid"></div>
+                <p id="emptyCategoryState" class="empty-state hidden">Không có sản phẩm phù hợp với bộ lọc hiện tại.</p>
+            </section>
+        </main>
+    </div>
+
+    <div id="site-footer"></div>
+    <script src="main.js"></script>
+</body>
+</html>

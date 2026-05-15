@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tài Liệu Skibidi - Giới thiệu và liên hệ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="about-contact">
+    <button id="backToTop" class="back-to-top" aria-label="Cuộn lên đầu trang">↑</button>
+    <div id="site-header"></div>
+
+    <div class="main-wrapper">
+        <main class="content">
+            <section class="section-heading">
+                <div>
+                    <p class="eyebrow">Giới thiệu</p>
+                    <h2>Về Tài Liệu Skibidi</h2>
+                    <p class="muted-text">Website tổng hợp tài liệu học tập theo nhiều nhóm ngành, hỗ trợ sinh viên tìm tài liệu nhanh và quản trị nội dung tập trung.</p>
+                </div>
+            </section>
+
+            <section class="info-grid">
+                <article class="info-card">
+                    <h3>Sứ mệnh</h3>
+                    <p>Cung cấp tài liệu học tập rõ ràng, dễ tìm kiếm và có phân loại cụ thể theo từng môn học, từng ngành đào tạo.</p>
+                </article>
+                <article class="info-card">
+                    <h3>Điểm nổi bật</h3>
+                    <p>Danh mục lớn, trang chi tiết sản phẩm, bình luận đánh giá, quản trị thêm sửa xóa và biểu mẫu liên hệ trực tiếp.</p>
+                </article>
+                <article class="info-card">
+                    <h3>Thông tin liên hệ</h3>
+                    <p>Email: contact@skibididoc.vn<br>Hotline: 0123.456.789<br>Địa chỉ: Hà Nội, Việt Nam</p>
+                </article>
+            </section>
+
+            <section class="comments-section">
+                <h3>Gửi ý kiến liên hệ</h3>
+                <form id="contactForm" class="comment-form">
+                    <input type="text" id="contactName" placeholder="Họ tên *" required>
+                    <input type="email" id="contactEmail" placeholder="Email *" required>
+                    <input type="text" id="contactSubject" placeholder="Chủ đề *" required>
+                    <textarea id="contactMessage" rows="5" placeholder="Nội dung liên hệ *" required></textarea>
+                    <button type="submit">Gửi liên hệ</button>
+                </form>
+                <div id="contactStatus" class="form-status"></div>
+            </section>
+        </main>
+    </div>
+
+    <div id="site-footer"></div>
+    <script src="main.js"></script>
+</body>
+</html>

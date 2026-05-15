@@ -1,0 +1,417 @@
+{
+  "products": [
+    {
+      "id": "it-web-01",
+      "title": "Bộ tài liệu HTML/CSS thực chiến",
+      "category": "it",
+      "subcategory": "Lập trình Web",
+      "price": 89000,
+      "originalPrice": 129000,
+      "pages": 210,
+      "format": "PDF",
+      "author": "Bộ môn Công nghệ Web",
+      "badge": "-35%",
+      "image": "https://via.placeholder.com/600x400?text=HTML+CSS",
+      "gallery": [
+        "https://via.placeholder.com/600x400?text=Landing+HTML",
+        "https://via.placeholder.com/600x400?text=Flexbox+Guide"
+      ],
+      "summary": "Bộ tài liệu nền tảng cho HTML, CSS, responsive layout và thực hành dựng giao diện web.",
+      "description": [
+        "Tổng hợp thẻ HTML, semantic layout và kỹ thuật tổ chức cấu trúc trang.",
+        "Phần CSS bao gồm flexbox, grid, responsive, animation và transition.",
+        "Có bài tập thực hành và mẫu giao diện hoàn chỉnh cho sinh viên."
+      ],
+      "soldCount": 13,
+      "active": true
+    },
+    {
+      "id": "it-os-01",
+      "title": "Slide Hệ điều hành căn bản",
+      "category": "it",
+      "subcategory": "Hệ điều hành",
+      "price": 0,
+      "originalPrice": 0,
+      "pages": 145,
+      "format": "PDF",
+      "author": "Khoa CNTT",
+      "badge": "Miễn phí",
+      "image": "https://via.placeholder.com/600x400?text=Operating+System",
+      "gallery": [
+        "https://via.placeholder.com/600x400?text=Process+Management"
+      ],
+      "summary": "Tài liệu tóm tắt các khái niệm tiến trình, bộ nhớ, đồng bộ và lập lịch CPU.",
+      "description": [
+        "Phù hợp cho môn nhập môn hệ điều hành và ôn tập giữa kỳ.",
+        "Bao gồm ví dụ về deadlock, scheduling và quản lý bộ nhớ."
+      ],
+      "soldCount": 20,
+      "active": true
+    },
+    {
+      "id": "it-ds-01",
+      "title": "Giáo trình Cấu trúc dữ liệu và giải thuật",
+      "category": "it",
+      "subcategory": "Cấu trúc dữ liệu",
+      "price": 65000,
+      "originalPrice": 80000,
+      "pages": 188,
+      "format": "PDF",
+      "author": "Viện CNTT&TT",
+      "badge": "HOT",
+      "image": "https://via.placeholder.com/600x400?text=Data+Structure",
+      "gallery": [
+        "https://via.placeholder.com/600x400?text=Tree+Graph"
+      ],
+      "summary": "Tài liệu về mảng, danh sách liên kết, stack, queue, cây và đồ thị.",
+      "description": [
+        "Trình bày từng cấu trúc dữ liệu từ cơ bản tới nâng cao.",
+        "Có pseudocode và ví dụ minh họa gần với bài tập trên lớp."
+      ],
+      "soldCount": 9,
+      "active": true
+    },
+    {
+      "id": "kt-marketing-01",
+      "title": "Đề cương Marketing căn bản",
+      "category": "kinhte",
+      "subcategory": "Marketing",
+      "price": 35000,
+      "originalPrice": 50000,
+      "pages": 120,
+      "format": "PDF",
+      "author": "Khoa Kinh tế",
+      "badge": "HOT",
+      "image": "https://via.placeholder.com/600x400?text=Marketing",
+      "gallery": [
+        "https://via.placeholder.com/600x400?text=4P+Model"
+      ],
+      "summary": "Đề cương ngắn gọn, có sơ đồ 4P và các case study cơ bản.",
+      "description": [
+        "Phù hợp để ôn tập cuối kỳ môn Marketing căn bản.",
+        "Có tóm tắt khái niệm và bộ câu hỏi nhanh."
+      ],
+      "soldCount": 8,
+      "active": true
+    },
+    {
+      "id": "kt-ke-toan-01",
+      "title": "Sổ tay Kế toán tài chính",
+      "category": "kinhte",
+      "subcategory": "Kế toán",
+      "price": 72000,
+      "originalPrice": 95000,
+      "pages": 160,
+      "format": "PDF",
+      "author": "Tổ bộ môn Kế toán",
+      "badge": "-20%",
+      "image": "https://via.placeholder.com/600x400?text=Accounting",
+      "gallery": [],
+      "summary": "Tài liệu về bút toán, định khoản và quy trình lập báo cáo tài chính cơ bản.",
+      "description": [
+        "Hệ thống hóa các nghiệp vụ kế toán thường gặp.",
+        "Có bài tập tự luyện và mẫu sổ kế toán."
+      ],
+      "soldCount": 5,
+      "active": true
+    },
+    {
+      "id": "kt-qtkd-01",
+      "title": "Tài liệu Quản trị kinh doanh tổng hợp",
+      "category": "kinhte",
+      "subcategory": "Quản trị kinh doanh",
+      "price": 55000,
+      "originalPrice": 70000,
+      "pages": 132,
+      "format": "PDF",
+      "author": "Giảng viên QTKD",
+      "badge": "Mới",
+      "image": "https://via.placeholder.com/600x400?text=Business",
+      "gallery": [],
+      "summary": "Tài liệu tóm tắt mô hình quản trị, chiến lược và vận hành doanh nghiệp.",
+      "description": [
+        "Phù hợp cho môn đại cương quản trị kinh doanh.",
+        "Có sơ đồ tư duy và các ví dụ doanh nghiệp thực tế."
+      ],
+      "soldCount": 4,
+      "active": true
+    },
+    {
+      "id": "nn-anh-01",
+      "title": "Combo TOEIC Reading nền tảng",
+      "category": "ngoaingu",
+      "subcategory": "Tiếng Anh",
+      "price": 48000,
+      "originalPrice": 68000,
+      "pages": 98,
+      "format": "PDF",
+      "author": "Trung tâm Ngoại ngữ",
+      "badge": "-15%",
+      "image": "https://via.placeholder.com/600x400?text=TOEIC",
+      "gallery": [],
+      "summary": "Tài liệu luyện từ vựng và đọc hiểu TOEIC theo chủ đề.",
+      "description": [
+        "Có bài luyện tập và đáp án chi tiết.",
+        "Thích hợp cho người mới bắt đầu ôn TOEIC."
+      ],
+      "soldCount": 11,
+      "active": true
+    },
+    {
+      "id": "nn-nhat-01",
+      "title": "Ngữ pháp JLPT N4 tinh gọn",
+      "category": "ngoaingu",
+      "subcategory": "Tiếng Nhật",
+      "price": 43000,
+      "originalPrice": 59000,
+      "pages": 110,
+      "format": "PDF",
+      "author": "Nhóm Nhật ngữ",
+      "badge": "",
+      "image": "https://via.placeholder.com/600x400?text=JLPT+N4",
+      "gallery": [],
+      "summary": "Tài liệu ngữ pháp N4 trình bày theo mẫu câu và ví dụ thực tế.",
+      "description": [
+        "Tổng hợp đầy đủ ngữ pháp quan trọng trong JLPT N4.",
+        "Có bài kiểm tra ngắn cuối mỗi chương."
+      ],
+      "soldCount": 3,
+      "active": true
+    },
+    {
+      "id": "ktdt-cokhi-01",
+      "title": "Bài giảng Cơ khí đại cương",
+      "category": "kythuat",
+      "subcategory": "Cơ khí",
+      "price": 58000,
+      "originalPrice": 76000,
+      "pages": 175,
+      "format": "PDF",
+      "author": "Khoa Cơ khí",
+      "badge": "",
+      "image": "https://via.placeholder.com/600x400?text=Mechanics",
+      "gallery": [],
+      "summary": "Tài liệu nhập môn cơ khí với phần bản vẽ, vật liệu và gia công cơ bản.",
+      "description": [
+        "Hữu ích cho các môn đại cương khối kỹ thuật.",
+        "Có bảng tổng hợp ký hiệu và công thức cơ bản."
+      ],
+      "soldCount": 6,
+      "active": true
+    },
+    {
+      "id": "ktdt-dientu-01",
+      "title": "Tài liệu Điện tử cơ bản",
+      "category": "kythuat",
+      "subcategory": "Điện tử",
+      "price": 62000,
+      "originalPrice": 79000,
+      "pages": 166,
+      "format": "PDF",
+      "author": "Khoa Điện tử",
+      "badge": "",
+      "image": "https://via.placeholder.com/600x400?text=Electronics",
+      "gallery": [],
+      "summary": "Tổng hợp linh kiện điện tử, mạch cơ bản và cách đọc sơ đồ mạch.",
+      "description": [
+        "Phần lý thuyết đi kèm ví dụ mạch ứng dụng.",
+        "Phù hợp cho sinh viên năm đầu chuyên ngành điện tử."
+      ],
+      "soldCount": 5,
+      "active": true
+    },
+    {
+      "id": "ktdt-tdh-01",
+      "title": "Giáo trình Nhập môn Tự động hóa",
+      "category": "kythuat",
+      "subcategory": "Tự động hóa",
+      "price": 68000,
+      "originalPrice": 86000,
+      "pages": 190,
+      "format": "PDF",
+      "author": "Bộ môn Tự động hóa",
+      "badge": "Mới",
+      "image": "https://via.placeholder.com/600x400?text=Automation",
+      "gallery": [],
+      "summary": "Tài liệu tổng quan về cảm biến, PLC và quy trình điều khiển công nghiệp.",
+      "description": [
+        "Có sơ đồ khối, ví dụ thực tế và câu hỏi tự luyện.",
+        "Dành cho sinh viên làm quen với hệ điều khiển tự động."
+      ],
+      "soldCount": 2,
+      "active": true
+    },
+    {
+      "id": "kh-toan-01",
+      "title": "Tóm tắt Toán cao cấp A1",
+      "category": "khoahoc",
+      "subcategory": "Toán",
+      "price": 40000,
+      "originalPrice": 52000,
+      "pages": 140,
+      "format": "PDF",
+      "author": "Nhóm trợ giảng Toán",
+      "badge": "Bán chạy",
+      "image": "https://via.placeholder.com/600x400?text=Calculus",
+      "gallery": [],
+      "summary": "Tài liệu ôn tập giới hạn, đạo hàm, tích phân và ứng dụng.",
+      "description": [
+        "Có ví dụ mẫu và đề cương ôn thi ngắn gọn.",
+        "Phù hợp cho sinh viên năm nhất."
+      ],
+      "soldCount": 14,
+      "active": true
+    },
+    {
+      "id": "kh-vatly-01",
+      "title": "Sổ tay Vật lý đại cương",
+      "category": "khoahoc",
+      "subcategory": "Vật lý",
+      "price": 46000,
+      "originalPrice": 60000,
+      "pages": 150,
+      "format": "PDF",
+      "author": "Nhóm học thuật Vật lý",
+      "badge": "",
+      "image": "https://via.placeholder.com/600x400?text=Physics",
+      "gallery": [],
+      "summary": "Tóm tắt động lực học, điện từ và quang học theo dạng công thức dễ tra cứu.",
+      "description": [
+        "Có bài tập mẫu cho từng chương.",
+        "Thuận tiện để ôn thi cuối kỳ."
+      ],
+      "soldCount": 4,
+      "active": true
+    },
+    {
+      "id": "kh-hoahoc-01",
+      "title": "Tổng hợp Hóa học cơ sở",
+      "category": "khoahoc",
+      "subcategory": "Hóa học",
+      "price": 42000,
+      "originalPrice": 56000,
+      "pages": 124,
+      "format": "PDF",
+      "author": "Tổ bộ môn Hóa",
+      "badge": "",
+      "image": "https://via.placeholder.com/600x400?text=Chemistry",
+      "gallery": [],
+      "summary": "Tài liệu phản ứng cơ bản, cấu tạo chất và bài tập hóa đại cương.",
+      "description": [
+        "Có phần tóm tắt công thức và phương pháp giải nhanh.",
+        "Phù hợp cho khối kỹ thuật và khoa học."
+      ],
+      "soldCount": 3,
+      "active": true
+    },
+    {
+      "id": "kn-giaotiep-01",
+      "title": "Cẩm nang Giao tiếp thuyết phục",
+      "category": "kynang",
+      "subcategory": "Giao tiếp",
+      "price": 30000,
+      "originalPrice": 45000,
+      "pages": 85,
+      "format": "PDF",
+      "author": "CLB Kỹ năng",
+      "badge": "",
+      "image": "https://via.placeholder.com/600x400?text=Communication",
+      "gallery": [],
+      "summary": "Tài liệu thực hành giao tiếp trong học tập, phỏng vấn và làm việc nhóm.",
+      "description": [
+        "Có checklist luyện tập mỗi tuần.",
+        "Ngắn gọn, dễ áp dụng."
+      ],
+      "soldCount": 8,
+      "active": true
+    },
+    {
+      "id": "kn-thuyettrinh-01",
+      "title": "Bí quyết Thuyết trình hiệu quả",
+      "category": "kynang",
+      "subcategory": "Thuyết trình",
+      "price": 32000,
+      "originalPrice": 47000,
+      "pages": 90,
+      "format": "PDF",
+      "author": "CLB Diễn thuyết",
+      "badge": "",
+      "image": "https://via.placeholder.com/600x400?text=Presentation",
+      "gallery": [],
+      "summary": "Hướng dẫn xây dựng slide, nói trước đám đông và xử lý phần hỏi đáp.",
+      "description": [
+        "Có checklist chuẩn bị trước khi trình bày.",
+        "Phù hợp cho thuyết trình môn học và seminar."
+      ],
+      "soldCount": 6,
+      "active": true
+    },
+    {
+      "id": "kn-cv-01",
+      "title": "Mẫu CV và kinh nghiệm phỏng vấn",
+      "category": "kynang",
+      "subcategory": "Viết CV",
+      "price": 28000,
+      "originalPrice": 39000,
+      "pages": 72,
+      "format": "PDF",
+      "author": "Trung tâm hỗ trợ việc làm",
+      "badge": "Mới",
+      "image": "https://via.placeholder.com/600x400?text=CV+Interview",
+      "gallery": [],
+      "summary": "Bộ mẫu CV cho sinh viên mới ra trường và danh sách câu hỏi phỏng vấn phổ biến.",
+      "description": [
+        "Có ví dụ theo từng vị trí cơ bản.",
+        "Kèm mẹo trả lời ngắn gọn và đúng trọng tâm."
+      ],
+      "soldCount": 9,
+      "active": true
+    },
+    {
+      "id": "nn-han-01",
+      "title": "Tài liệu tiếng Hàn TOPIK sơ cấp",
+      "category": "ngoaingu",
+      "subcategory": "Tiếng Hàn",
+      "price": 45000,
+      "originalPrice": 61000,
+      "pages": 118,
+      "format": "PDF",
+      "author": "Nhóm Hàn ngữ",
+      "badge": "",
+      "image": "https://via.placeholder.com/600x400?text=TOPIK",
+      "gallery": [],
+      "summary": "Tổng hợp từ vựng, ngữ pháp sơ cấp và bài đọc ngắn cho người mới học tiếng Hàn.",
+      "description": [
+        "Có bài luyện tập theo từng chủ đề quen thuộc.",
+        "Thích hợp để luyện TOPIK sơ cấp."
+      ],
+      "soldCount": 4,
+      "active": true
+    }
+  ],
+  "comments": [
+    {
+      "id": "cmt-1",
+      "productId": "it-web-01",
+      "name": "Sinh viên giấu tên",
+      "email": "sv@example.com",
+      "content": "Tài liệu rất dễ theo dõi, phần HTML và CSS được trình bày theo từng chủ đề nên mình có thể ôn nhanh trước khi làm bài tập lớn. Ví dụ khá sát với bài thực hành trên lớp và bố cục tài liệu rõ ràng.",
+      "createdAt": "2026-05-14T12:00:00.000Z"
+    }
+  ],
+  "contacts": [],
+  "orders": [
+    {
+      "id": "order-1778809606867",
+      "productId": "it-web-01",
+      "quantity": 1,
+      "createdAt": "2026-05-15T01:46:46.867Z"
+    },
+    {
+      "id": "order-1778809636199",
+      "productId": "kt-marketing-01",
+      "quantity": 1,
+      "createdAt": "2026-05-15T01:47:16.199Z"
+    }
+  ]
+}

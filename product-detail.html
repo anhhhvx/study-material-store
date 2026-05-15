@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tài Liệu Skibidi - Chi tiết sản phẩm</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="product-detail">
+    <button id="backToTop" class="back-to-top" aria-label="Cuộn lên đầu trang">↑</button>
+    <div id="site-header"></div>
+
+    <div class="main-wrapper">
+        <main class="content">
+            <nav class="breadcrumb" id="productBreadcrumb"></nav>
+
+            <div class="product-detail-layout">
+                <div class="product-gallery">
+                    <img id="productImage" src="" alt="Ảnh sản phẩm">
+                    <div id="productThumbs" class="thumb-grid"></div>
+                </div>
+
+                <div class="product-info">
+                    <span id="productBadge" class="doc-promo hidden"></span>
+                    <h2 id="productTitle"></h2>
+                    <p id="productMeta" class="muted-text"></p>
+                    <div id="productPrice" class="price-tag"></div>
+                    <p id="productSummary" class="product-summary"></p>
+
+                    <div class="info-card">
+                        <h3>Giới thiệu chi tiết</h3>
+                        <ul id="productDescription" class="detail-list"></ul>
+                    </div>
+
+                    <button id="productAddCartBtn" class="btn-add-cart product-cart-btn" type="button">Thêm vào giỏ hàng</button>
+                </div>
+            </div>
+
+            <section class="comments-section">
+                <h3>Bình luận và đánh giá</h3>
+                <form id="commentForm" class="comment-form">
+                    <input type="text" id="cmtName" placeholder="Tên của bạn *" required>
+                    <input type="email" id="cmtEmail" placeholder="Email của bạn *" required>
+                    <textarea id="cmtContent" rows="4" placeholder="Nhập nội dung bình luận tối thiểu 100 ký tự *" required></textarea>
+                    <button type="submit">Gửi bình luận</button>
+                </form>
+                <div id="commentList" class="comment-list"></div>
+            </section>
+
+            <section class="comments-section">
+                <h3>Sản phẩm liên quan</h3>
+                <div id="relatedProducts" class="doc-grid"></div>
+            </section>
+        </main>
+    </div>
+
+    <div id="site-footer"></div>
+    <script src="main.js"></script>
+</body>
+</html>

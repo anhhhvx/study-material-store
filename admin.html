@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tài Liệu Skibidi - Quản trị</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="admin">
+    <button id="backToTop" class="back-to-top" aria-label="Cuộn lên đầu trang">↑</button>
+    <div id="site-header"></div>
+
+    <div class="main-wrapper">
+        <main class="content">
+            <section class="section-heading">
+                <div>
+                    <p class="eyebrow">Trang quản trị</p>
+                    <h2>Quản lý toàn bộ sản phẩm</h2>
+                    <p class="muted-text">Xem danh sách tài liệu, số lượng đã bán, thêm mới, chỉnh sửa hoặc ẩn sản phẩm ngay trong cùng một trang.</p>
+                </div>
+                <button id="openCreateModalBtn" class="btn-primary" type="button">Thêm sản phẩm</button>
+            </section>
+
+            <section class="admin-summary" id="adminSummary"></section>
+
+            <section class="admin-table-wrap">
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>Tên tài liệu</th>
+                            <th>Danh mục</th>
+                            <th>Giá</th>
+                            <th>Đã bán</th>
+                            <th>Trạng thái</th>
+                            <th>Thao tác</th>
+                        </tr>
+                    </thead>
+                    <tbody id="adminProductRows"></tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+
+    <section id="productModal" class="modal hidden" aria-hidden="true">
+        <div class="modal-panel">
+            <div class="modal-header">
+                <h3 id="modalTitle">Thêm sản phẩm</h3>
+                <button id="closeModalBtn" class="icon-btn" type="button">✕</button>
+            </div>
+            <form id="adminProductForm" class="admin-form">
+                <input type="hidden" id="productId">
+                <div class="field-group">
+                    <label for="productTitleInput">Tên tài liệu</label>
+                    <input id="productTitleInput" type="text" required>
+                </div>
+                <div class="field-grid">
+                    <div class="field-group">
+                        <label for="productCategoryInput">Danh mục</label>
+                        <select id="productCategoryInput" required></select>
+                    </div>
+                    <div class="field-group">
+                        <label for="productSubcategoryInput">Nhóm con</label>
+                        <input id="productSubcategoryInput" type="text" required>
+                    </div>
+                </div>
+                <div class="field-grid">
+                    <div class="field-group">
+                        <label for="productPriceInput">Giá</label>
+                        <input id="productPriceInput" type="number" min="0" required>
+                    </div>
+                    <div class="field-group">
+                        <label for="productOriginalPriceInput">Giá gốc</label>
+                        <input id="productOriginalPriceInput" type="number" min="0">
+                    </div>
+                </div>
+                <div class="field-grid">
+                    <div class="field-group">
+                        <label for="productPagesInput">Số trang</label>
+                        <input id="productPagesInput" type="number" min="1" required>
+                    </div>
+                    <div class="field-group">
+                        <label for="productFormatInput">Định dạng</label>
+                        <input id="productFormatInput" type="text" value="PDF" required>
+                    </div>
+                </div>
+                <div class="field-grid">
+                    <div class="field-group">
+                        <label for="productAuthorInput">Tác giả</label>
+                        <input id="productAuthorInput" type="text" required>
+                    </div>
+                    <div class="field-group">
+                        <label for="productBadgeInput">Nhãn ưu đãi</label>
+                        <input id="productBadgeInput" type="text" placeholder="HOT, -20%, Mới">
+                    </div>
+                </div>
+                <div class="field-group">
+                    <label for="productImageInput">URL ảnh</label>
+                    <input id="productImageInput" type="text" required>
+                </div>
+                <div class="field-group">
+                    <label for="productSummaryInput">Mô tả ngắn</label>
+                    <textarea id="productSummaryInput" rows="3" required></textarea>
+                </div>
+                <div class="field-group">
+                    <label for="productDescriptionInput">Mô tả chi tiết</label>
+                    <textarea id="productDescriptionInput" rows="5" placeholder="Mỗi ý một dòng" required></textarea>
+                </div>
+                <div class="modal-actions">
+                    <button class="btn-secondary" id="cancelModalBtn" type="button">Hủy</button>
+                    <button class="btn-primary" type="submit">Lưu sản phẩm</button>
+                </div>
+                <div id="adminFormStatus" class="form-status"></div>
+            </form>
+        </div>
+    </section>
+
+    <div id="site-footer"></div>
+    <script src="main.js"></script>
+</body>
+</html>
